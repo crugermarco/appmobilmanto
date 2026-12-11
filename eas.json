@@ -1,6 +1,6 @@
 {
   "cli": {
-    "version": ">= 28.2.0",
+    "version": ">= 13.0.0",
     "appVersionSource": "remote"
   },
   "build": {
@@ -11,7 +11,7 @@
     "preview": {
       "distribution": "internal",
       "android": {
-        "image": "latest"
+        "buildType": "apk"
       }
     },
     "production": {
